@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMO AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="images.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- LOADING -->
+
+    <div id="loading-screen">
+
+        <div class="loader-container">
+
+            <h1 class="glitch">BMO AI</h1>
+
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+
+            <p>Inicializando sistema neural...</p>
+
+        </div>
+
+    </div>
+
+    <!-- INTRO -->
+
+    <section id="intro-screen" class="screen">
+
+        <div class="intro-animation">
+<img src="images.jpg" alt="BMO" class="intro-image">
+            <h1>BMO AI</h1>
+
+            <p id="typing-text"></p>
+
+            <button id="continue-btn">
+                CONTINUAR
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- TUTORIAL -->
+
+    <section id="tutorial-screen" class="screen">
+
+        <div class="tutorial-box">
+
+            <h1>TUTORIAL</h1>
+
+            <div class="tutorial-grid">
+
+                <div class="tutorial-card">
+                    <h2>Justiça</h2>
+                    <p>
+                        Mede ética, igualdade e equilíbrio social.
+                    </p>
+                </div>
+
+                <div class="tutorial-card">
+                    <h2>Economia</h2>
+                    <p>
+                        Representa crescimento financeiro e estabilidade.
+                    </p>
+                </div>
+
+                <div class="tutorial-card">
+                    <h2>Liberdade</h2>
+                    <p>
+                        Mede privacidade e direitos da população.
+                    </p>
+                </div>
+
+                <div class="tutorial-card">
+                    <h2>Eficiência</h2>
+                    <p>
+                        Mostra o desempenho e poder da IA.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="rules-box">
+
+                <h2>COMO GANHAR OU PERDER</h2>
+
+                <p>
+                    Cada escolha altera os indicadores da sociedade.
+                </p>
+
+                <p>
+                    Se você focar apenas em eficiência,
+                    poderá criar uma ditadura digital.
+                </p>
+
+                <p>
+                    Se tentar agradar todos,
+                    poderá causar colapso econômico.
+                </p>
+
+                <p>
+                    O objetivo é equilibrar:
+                </p>
+
+                <ul>
+                    <li>Justiça</li>
+                    <li>Economia</li>
+                    <li>Liberdade</li>
+                    <li>Eficiência</li>
+                </ul>
+
+                <p class="warning">
+                    Decisões extremas geram consequências extremas.
+                </p>
+
+            </div>
+
+            <button id="start-btn">
+                INICIAR SIMULAÇÃO
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- GAME -->
+
+    <section id="game-screen" class="screen">
+
+        <header>
+
+            <div class="logo">
+                BMO AI
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-box">
+
+                    <span>⚖️ Justiça</span>
+
+                    <div class="bar">
+                        <div id="justice-bar" class="fill"></div>
+                    </div>
+
+                    <small id="justice-value">50</small>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <span>💰 Economia</span>
+
+                    <div class="bar">
+                        <div id="economy-bar" class="fill"></div>
+                    </div>
+
+                    <small id="economy-value">50</small>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <span>🕊️ Liberdade</span>
+
+                    <div class="bar">
+                        <div id="freedom-bar" class="fill"></div>
+                    </div>
+
+                    <small id="freedom-value">50</small>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <span>🤖 Eficiência</span>
+
+                    <div class="bar">
+                        <div id="efficiency-bar" class="fill"></div>
+                    </div>
+
+                    <small id="efficiency-value">50</small>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <main>
+
+            <div class="question-card">
+
+                <div id="question-number" class="question-number">
+                    Caso 1
+                </div>
+
+                <h2 id="question-title"></h2>
+
+                <p id="question-text"></p>
+
+                <div id="choices" class="choices"></div>
+
+            </div>
+
+            <div class="log-box">
+
+                <h3>RELATÓRIO</h3>
+
+                <div id="log"></div>
+
+            </div>
+
+        </main>
+
+    </section>
+
+    <!-- FINAL -->
+
+    <section id="end-screen" class="screen">
+
+        <div class="end-box">
+  <img src="images.jpg" alt="BMO" class="end-image">
+            <h1>RESULTADO FINAL</h1>
+
+            <h2 id="ending-title"></h2>
+
+            <p id="ending-text"></p>
+
+            <div class="final-stats">
+
+                <p>⚖️ Justiça: <span id="final-justice"></span></p>
+                <p>💰 Economia: <span id="final-economy"></span></p>
+                <p>🕊️ Liberdade: <span id="final-freedom"></span></p>
+                <p>🤖 Eficiência: <span id="final-efficiency"></span></p>
+
+            </div>
+
+            <button onclick="location.reload()">
+                REINICIAR
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
